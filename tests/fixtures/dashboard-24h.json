@@ -1,0 +1,2422 @@
+{
+ "range": "24h",
+ "start": "2026-12-28T14:30:00+00:00",
+ "end": "2026-12-29T14:30:00+00:00",
+ "bucket_seconds": 1800,
+ "generated_at": "2026-12-29T14:13:00+00:00",
+ "summary": {
+  "sites": 5,
+  "by_status": {
+   "down": 1,
+   "recovering": 1,
+   "waiting": 0,
+   "up": 2,
+   "paused": 1
+  },
+  "checks": 1140,
+  "uptime_percent": 99.47,
+  "open_incidents": 2,
+  "certificates_needing_attention": 1,
+  "series": [
+   {
+    "start": "2026-12-28T14:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 199,
+    "max_ms": 320
+   },
+   {
+    "start": "2026-12-28T15:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 204,
+    "max_ms": 346
+   },
+   {
+    "start": "2026-12-28T15:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 197,
+    "max_ms": 313
+   },
+   {
+    "start": "2026-12-28T16:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 196,
+    "max_ms": 316
+   },
+   {
+    "start": "2026-12-28T16:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 195,
+    "max_ms": 354
+   },
+   {
+    "start": "2026-12-28T17:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 198,
+    "max_ms": 341
+   },
+   {
+    "start": "2026-12-28T17:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 194,
+    "max_ms": 332
+   },
+   {
+    "start": "2026-12-28T18:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 192,
+    "max_ms": 360
+   },
+   {
+    "start": "2026-12-28T18:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 186,
+    "max_ms": 303
+   },
+   {
+    "start": "2026-12-28T19:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 169,
+    "max_ms": 292
+   },
+   {
+    "start": "2026-12-28T19:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 167,
+    "max_ms": 293
+   },
+   {
+    "start": "2026-12-28T20:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 166,
+    "max_ms": 274
+   },
+   {
+    "start": "2026-12-28T20:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 162,
+    "max_ms": 262
+   },
+   {
+    "start": "2026-12-28T21:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 156,
+    "max_ms": 264
+   },
+   {
+    "start": "2026-12-28T21:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 160,
+    "max_ms": 265
+   },
+   {
+    "start": "2026-12-28T22:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 150,
+    "max_ms": 239
+   },
+   {
+    "start": "2026-12-28T22:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 145,
+    "max_ms": 244
+   },
+   {
+    "start": "2026-12-28T23:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 141,
+    "max_ms": 246
+   },
+   {
+    "start": "2026-12-28T23:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 137,
+    "max_ms": 225
+   },
+   {
+    "start": "2026-12-29T00:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 123,
+    "max_ms": 225
+   },
+   {
+    "start": "2026-12-29T00:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 130,
+    "max_ms": 233
+   },
+   {
+    "start": "2026-12-29T01:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 124,
+    "max_ms": 234
+   },
+   {
+    "start": "2026-12-29T01:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 118,
+    "max_ms": 185
+   },
+   {
+    "start": "2026-12-29T02:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 122,
+    "max_ms": 216
+   },
+   {
+    "start": "2026-12-29T02:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 123,
+    "max_ms": 242
+   },
+   {
+    "start": "2026-12-29T03:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 118,
+    "max_ms": 205
+   },
+   {
+    "start": "2026-12-29T03:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 122,
+    "max_ms": 253
+   },
+   {
+    "start": "2026-12-29T04:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 122,
+    "max_ms": 200
+   },
+   {
+    "start": "2026-12-29T04:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 120,
+    "max_ms": 189
+   },
+   {
+    "start": "2026-12-29T05:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 136,
+    "max_ms": 239
+   },
+   {
+    "start": "2026-12-29T05:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 133,
+    "max_ms": 211
+   },
+   {
+    "start": "2026-12-29T06:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 132,
+    "max_ms": 234
+   },
+   {
+    "start": "2026-12-29T06:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 142,
+    "max_ms": 241
+   },
+   {
+    "start": "2026-12-29T07:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 146,
+    "max_ms": 260
+   },
+   {
+    "start": "2026-12-29T07:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 148,
+    "max_ms": 265
+   },
+   {
+    "start": "2026-12-29T08:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 154,
+    "max_ms": 254
+   },
+   {
+    "start": "2026-12-29T08:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 164,
+    "max_ms": 282
+   },
+   {
+    "start": "2026-12-29T09:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 163,
+    "max_ms": 284
+   },
+   {
+    "start": "2026-12-29T09:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 170,
+    "max_ms": 292
+   },
+   {
+    "start": "2026-12-29T10:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 177,
+    "max_ms": 298
+   },
+   {
+    "start": "2026-12-29T10:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 179,
+    "max_ms": 291
+   },
+   {
+    "start": "2026-12-29T11:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 186,
+    "max_ms": 285
+   },
+   {
+    "start": "2026-12-29T11:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 191,
+    "max_ms": 346
+   },
+   {
+    "start": "2026-12-29T12:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 200,
+    "max_ms": 335
+   },
+   {
+    "start": "2026-12-29T12:30:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 190,
+    "max_ms": 332
+   },
+   {
+    "start": "2026-12-29T13:00:00+00:00",
+    "checks": 24,
+    "failed": 0,
+    "avg_ms": 196,
+    "max_ms": 344
+   },
+   {
+    "start": "2026-12-29T13:30:00+00:00",
+    "checks": 24,
+    "failed": 3,
+    "avg_ms": 184,
+    "max_ms": 342
+   },
+   {
+    "start": "2026-12-29T14:00:00+00:00",
+    "checks": 12,
+    "failed": 3,
+    "avg_ms": 193,
+    "max_ms": 314
+   }
+  ]
+ },
+ "sites": [
+  {
+   "id": "ab687065-6601-4499-a84d-548b3cdec1df",
+   "name": "Shop",
+   "url": "https://shop.example",
+   "status": "down",
+   "status_since": "2026-12-29T14:01:00+00:00",
+   "last_checked": "2026-12-29T14:11:00+00:00",
+   "last_error": "Answered with HTTP 503",
+   "checks": 285,
+   "uptime_percent": 98.95,
+   "response_ms_p50": 180,
+   "response_ms_p95": 236,
+   "certificate": {
+    "valid": true,
+    "days_left": 81,
+    "error": null,
+    "check_enabled": true,
+    "warning_days": 30
+   },
+   "open_incidents": [
+    {
+     "id": 5,
+     "kind": "down",
+     "state": "open",
+     "started_at": "2026-12-29T14:01:00+00:00",
+     "times_down": 1
+    }
+   ],
+   "series": [
+    {
+     "start": "2026-12-28T14:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 230,
+     "max_ms": 262
+    },
+    {
+     "start": "2026-12-28T15:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 233,
+     "max_ms": 274
+    },
+    {
+     "start": "2026-12-28T15:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 228,
+     "max_ms": 248
+    },
+    {
+     "start": "2026-12-28T16:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 224,
+     "max_ms": 253
+    },
+    {
+     "start": "2026-12-28T16:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 195,
+     "max_ms": 211
+    },
+    {
+     "start": "2026-12-28T17:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 214,
+     "max_ms": 232
+    },
+    {
+     "start": "2026-12-28T17:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 227,
+     "max_ms": 254
+    },
+    {
+     "start": "2026-12-28T18:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 201,
+     "max_ms": 225
+    },
+    {
+     "start": "2026-12-28T18:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 213,
+     "max_ms": 239
+    },
+    {
+     "start": "2026-12-28T19:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 182,
+     "max_ms": 215
+    },
+    {
+     "start": "2026-12-28T19:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 190,
+     "max_ms": 225
+    },
+    {
+     "start": "2026-12-28T20:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 184,
+     "max_ms": 219
+    },
+    {
+     "start": "2026-12-28T20:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 181,
+     "max_ms": 211
+    },
+    {
+     "start": "2026-12-28T21:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 164,
+     "max_ms": 190
+    },
+    {
+     "start": "2026-12-28T21:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 185,
+     "max_ms": 206
+    },
+    {
+     "start": "2026-12-28T22:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 162,
+     "max_ms": 186
+    },
+    {
+     "start": "2026-12-28T22:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 169,
+     "max_ms": 201
+    },
+    {
+     "start": "2026-12-28T23:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 165,
+     "max_ms": 191
+    },
+    {
+     "start": "2026-12-28T23:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 162,
+     "max_ms": 192
+    },
+    {
+     "start": "2026-12-29T00:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 149,
+     "max_ms": 190
+    },
+    {
+     "start": "2026-12-29T00:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 137,
+     "max_ms": 154
+    },
+    {
+     "start": "2026-12-29T01:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 143,
+     "max_ms": 165
+    },
+    {
+     "start": "2026-12-29T01:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 136,
+     "max_ms": 156
+    },
+    {
+     "start": "2026-12-29T02:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 136,
+     "max_ms": 152
+    },
+    {
+     "start": "2026-12-29T02:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 138,
+     "max_ms": 176
+    },
+    {
+     "start": "2026-12-29T03:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 134,
+     "max_ms": 161
+    },
+    {
+     "start": "2026-12-29T03:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 134,
+     "max_ms": 178
+    },
+    {
+     "start": "2026-12-29T04:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 137,
+     "max_ms": 157
+    },
+    {
+     "start": "2026-12-29T04:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 136,
+     "max_ms": 158
+    },
+    {
+     "start": "2026-12-29T05:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 137,
+     "max_ms": 166
+    },
+    {
+     "start": "2026-12-29T05:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 150,
+     "max_ms": 189
+    },
+    {
+     "start": "2026-12-29T06:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 145,
+     "max_ms": 162
+    },
+    {
+     "start": "2026-12-29T06:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 165,
+     "max_ms": 192
+    },
+    {
+     "start": "2026-12-29T07:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 154,
+     "max_ms": 203
+    },
+    {
+     "start": "2026-12-29T07:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 159,
+     "max_ms": 180
+    },
+    {
+     "start": "2026-12-29T08:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 179,
+     "max_ms": 217
+    },
+    {
+     "start": "2026-12-29T08:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 181,
+     "max_ms": 194
+    },
+    {
+     "start": "2026-12-29T09:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 179,
+     "max_ms": 213
+    },
+    {
+     "start": "2026-12-29T09:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 187,
+     "max_ms": 224
+    },
+    {
+     "start": "2026-12-29T10:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 210,
+     "max_ms": 235
+    },
+    {
+     "start": "2026-12-29T10:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 198,
+     "max_ms": 216
+    },
+    {
+     "start": "2026-12-29T11:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 213,
+     "max_ms": 240
+    },
+    {
+     "start": "2026-12-29T11:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 218,
+     "max_ms": 227
+    },
+    {
+     "start": "2026-12-29T12:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 218,
+     "max_ms": 252
+    },
+    {
+     "start": "2026-12-29T12:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 221,
+     "max_ms": 260
+    },
+    {
+     "start": "2026-12-29T13:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 207,
+     "max_ms": 225
+    },
+    {
+     "start": "2026-12-29T13:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 218,
+     "max_ms": 237
+    },
+    {
+     "start": "2026-12-29T14:00:00+00:00",
+     "checks": 3,
+     "failed": 3,
+     "avg_ms": null,
+     "max_ms": null
+    }
+   ],
+   "recent_checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "10377e11-8c08-4b85-afb3-fdf9c9c6d36a",
+   "name": "Blog",
+   "url": "https://blog.example",
+   "status": "recovering",
+   "status_since": "2026-12-29T13:51:00+00:00",
+   "last_checked": "2026-12-29T14:11:00+00:00",
+   "last_error": null,
+   "checks": 285,
+   "uptime_percent": 98.95,
+   "response_ms_p50": 237,
+   "response_ms_p95": 317,
+   "certificate": {
+    "valid": true,
+    "days_left": 64,
+    "error": null,
+    "check_enabled": true,
+    "warning_days": 30
+   },
+   "open_incidents": [
+    {
+     "id": 4,
+     "kind": "down",
+     "state": "recovering",
+     "started_at": "2026-12-29T13:31:00+00:00",
+     "times_down": 2
+    }
+   ],
+   "series": [
+    {
+     "start": "2026-12-28T14:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 295,
+     "max_ms": 320
+    },
+    {
+     "start": "2026-12-28T15:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 298,
+     "max_ms": 346
+    },
+    {
+     "start": "2026-12-28T15:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 282,
+     "max_ms": 313
+    },
+    {
+     "start": "2026-12-28T16:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 285,
+     "max_ms": 316
+    },
+    {
+     "start": "2026-12-28T16:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 304,
+     "max_ms": 354
+    },
+    {
+     "start": "2026-12-28T17:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 302,
+     "max_ms": 341
+    },
+    {
+     "start": "2026-12-28T17:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 278,
+     "max_ms": 332
+    },
+    {
+     "start": "2026-12-28T18:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 291,
+     "max_ms": 360
+    },
+    {
+     "start": "2026-12-28T18:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 262,
+     "max_ms": 303
+    },
+    {
+     "start": "2026-12-28T19:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 255,
+     "max_ms": 292
+    },
+    {
+     "start": "2026-12-28T19:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 248,
+     "max_ms": 293
+    },
+    {
+     "start": "2026-12-28T20:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 252,
+     "max_ms": 274
+    },
+    {
+     "start": "2026-12-28T20:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 234,
+     "max_ms": 262
+    },
+    {
+     "start": "2026-12-28T21:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 234,
+     "max_ms": 264
+    },
+    {
+     "start": "2026-12-28T21:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 231,
+     "max_ms": 265
+    },
+    {
+     "start": "2026-12-28T22:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 219,
+     "max_ms": 239
+    },
+    {
+     "start": "2026-12-28T22:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 211,
+     "max_ms": 244
+    },
+    {
+     "start": "2026-12-28T23:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 196,
+     "max_ms": 246
+    },
+    {
+     "start": "2026-12-28T23:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 190,
+     "max_ms": 225
+    },
+    {
+     "start": "2026-12-29T00:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 172,
+     "max_ms": 225
+    },
+    {
+     "start": "2026-12-29T00:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 210,
+     "max_ms": 233
+    },
+    {
+     "start": "2026-12-29T01:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 180,
+     "max_ms": 234
+    },
+    {
+     "start": "2026-12-29T01:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 164,
+     "max_ms": 185
+    },
+    {
+     "start": "2026-12-29T02:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 182,
+     "max_ms": 216
+    },
+    {
+     "start": "2026-12-29T02:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 181,
+     "max_ms": 242
+    },
+    {
+     "start": "2026-12-29T03:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 179,
+     "max_ms": 205
+    },
+    {
+     "start": "2026-12-29T03:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 196,
+     "max_ms": 253
+    },
+    {
+     "start": "2026-12-29T04:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 177,
+     "max_ms": 200
+    },
+    {
+     "start": "2026-12-29T04:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 170,
+     "max_ms": 189
+    },
+    {
+     "start": "2026-12-29T05:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 204,
+     "max_ms": 239
+    },
+    {
+     "start": "2026-12-29T05:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 198,
+     "max_ms": 211
+    },
+    {
+     "start": "2026-12-29T06:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 202,
+     "max_ms": 234
+    },
+    {
+     "start": "2026-12-29T06:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 220,
+     "max_ms": 241
+    },
+    {
+     "start": "2026-12-29T07:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 227,
+     "max_ms": 260
+    },
+    {
+     "start": "2026-12-29T07:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 224,
+     "max_ms": 265
+    },
+    {
+     "start": "2026-12-29T08:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 213,
+     "max_ms": 254
+    },
+    {
+     "start": "2026-12-29T08:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 246,
+     "max_ms": 282
+    },
+    {
+     "start": "2026-12-29T09:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 247,
+     "max_ms": 284
+    },
+    {
+     "start": "2026-12-29T09:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 252,
+     "max_ms": 292
+    },
+    {
+     "start": "2026-12-29T10:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 252,
+     "max_ms": 298
+    },
+    {
+     "start": "2026-12-29T10:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 258,
+     "max_ms": 291
+    },
+    {
+     "start": "2026-12-29T11:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 270,
+     "max_ms": 285
+    },
+    {
+     "start": "2026-12-29T11:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 286,
+     "max_ms": 346
+    },
+    {
+     "start": "2026-12-29T12:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 296,
+     "max_ms": 335
+    },
+    {
+     "start": "2026-12-29T12:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 282,
+     "max_ms": 332
+    },
+    {
+     "start": "2026-12-29T13:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 300,
+     "max_ms": 344
+    },
+    {
+     "start": "2026-12-29T13:30:00+00:00",
+     "checks": 6,
+     "failed": 3,
+     "avg_ms": 306,
+     "max_ms": 342
+    },
+    {
+     "start": "2026-12-29T14:00:00+00:00",
+     "checks": 3,
+     "failed": 0,
+     "avg_ms": 277,
+     "max_ms": 314
+    }
+   ],
+   "recent_checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "c9a8de34-8917-49fb-b215-c46d9e644dce",
+   "name": "API",
+   "url": "https://api.example",
+   "status": "up",
+   "status_since": "2026-12-22T09:56:00+00:00",
+   "last_checked": "2026-12-29T14:11:00+00:00",
+   "last_error": null,
+   "checks": 285,
+   "uptime_percent": 100.0,
+   "response_ms_p50": 129,
+   "response_ms_p95": 176,
+   "certificate": {
+    "valid": true,
+    "days_left": 203,
+    "error": null,
+    "check_enabled": true,
+    "warning_days": 30
+   },
+   "open_incidents": [],
+   "series": [
+    {
+     "start": "2026-12-28T14:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 153,
+     "max_ms": 173
+    },
+    {
+     "start": "2026-12-28T15:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 166,
+     "max_ms": 178
+    },
+    {
+     "start": "2026-12-28T15:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 163,
+     "max_ms": 178
+    },
+    {
+     "start": "2026-12-28T16:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 159,
+     "max_ms": 168
+    },
+    {
+     "start": "2026-12-28T16:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 163,
+     "max_ms": 176
+    },
+    {
+     "start": "2026-12-28T17:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 158,
+     "max_ms": 174
+    },
+    {
+     "start": "2026-12-28T17:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 163,
+     "max_ms": 191
+    },
+    {
+     "start": "2026-12-28T18:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 163,
+     "max_ms": 197
+    },
+    {
+     "start": "2026-12-28T18:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 156,
+     "max_ms": 189
+    },
+    {
+     "start": "2026-12-28T19:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 134,
+     "max_ms": 157
+    },
+    {
+     "start": "2026-12-28T19:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 133,
+     "max_ms": 153
+    },
+    {
+     "start": "2026-12-28T20:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 138,
+     "max_ms": 165
+    },
+    {
+     "start": "2026-12-28T20:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 132,
+     "max_ms": 157
+    },
+    {
+     "start": "2026-12-28T21:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 127,
+     "max_ms": 132
+    },
+    {
+     "start": "2026-12-28T21:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 126,
+     "max_ms": 144
+    },
+    {
+     "start": "2026-12-28T22:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 128,
+     "max_ms": 143
+    },
+    {
+     "start": "2026-12-28T22:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 118,
+     "max_ms": 139
+    },
+    {
+     "start": "2026-12-28T23:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 120,
+     "max_ms": 139
+    },
+    {
+     "start": "2026-12-28T23:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 118,
+     "max_ms": 144
+    },
+    {
+     "start": "2026-12-29T00:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 94,
+     "max_ms": 121
+    },
+    {
+     "start": "2026-12-29T00:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 104,
+     "max_ms": 117
+    },
+    {
+     "start": "2026-12-29T01:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 96,
+     "max_ms": 108
+    },
+    {
+     "start": "2026-12-29T01:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 105,
+     "max_ms": 114
+    },
+    {
+     "start": "2026-12-29T02:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 104,
+     "max_ms": 124
+    },
+    {
+     "start": "2026-12-29T02:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 103,
+     "max_ms": 124
+    },
+    {
+     "start": "2026-12-29T03:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 98,
+     "max_ms": 116
+    },
+    {
+     "start": "2026-12-29T03:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 87,
+     "max_ms": 108
+    },
+    {
+     "start": "2026-12-29T04:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 103,
+     "max_ms": 115
+    },
+    {
+     "start": "2026-12-29T04:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 100,
+     "max_ms": 129
+    },
+    {
+     "start": "2026-12-29T05:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 116,
+     "max_ms": 131
+    },
+    {
+     "start": "2026-12-29T05:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 105,
+     "max_ms": 137
+    },
+    {
+     "start": "2026-12-29T06:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 104,
+     "max_ms": 114
+    },
+    {
+     "start": "2026-12-29T06:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 101,
+     "max_ms": 108
+    },
+    {
+     "start": "2026-12-29T07:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 112,
+     "max_ms": 121
+    },
+    {
+     "start": "2026-12-29T07:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 120,
+     "max_ms": 136
+    },
+    {
+     "start": "2026-12-29T08:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 123,
+     "max_ms": 142
+    },
+    {
+     "start": "2026-12-29T08:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 138,
+     "max_ms": 174
+    },
+    {
+     "start": "2026-12-29T09:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 131,
+     "max_ms": 159
+    },
+    {
+     "start": "2026-12-29T09:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 134,
+     "max_ms": 156
+    },
+    {
+     "start": "2026-12-29T10:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 143,
+     "max_ms": 160
+    },
+    {
+     "start": "2026-12-29T10:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 153,
+     "max_ms": 168
+    },
+    {
+     "start": "2026-12-29T11:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 150,
+     "max_ms": 179
+    },
+    {
+     "start": "2026-12-29T11:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 155,
+     "max_ms": 177
+    },
+    {
+     "start": "2026-12-29T12:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 166,
+     "max_ms": 187
+    },
+    {
+     "start": "2026-12-29T12:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 142,
+     "max_ms": 164
+    },
+    {
+     "start": "2026-12-29T13:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 160,
+     "max_ms": 191
+    },
+    {
+     "start": "2026-12-29T13:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 158,
+     "max_ms": 177
+    },
+    {
+     "start": "2026-12-29T14:00:00+00:00",
+     "checks": 3,
+     "failed": 0,
+     "avg_ms": 186,
+     "max_ms": 216
+    }
+   ],
+   "recent_checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "37d0bc19-f9d5-4aec-894e-86a4ac812d69",
+   "name": "Docs",
+   "url": "https://docs.example",
+   "status": "up",
+   "status_since": "2026-11-22T14:01:00+00:00",
+   "last_checked": "2026-12-29T14:11:00+00:00",
+   "last_error": null,
+   "checks": 285,
+   "uptime_percent": 100.0,
+   "response_ms_p50": 97,
+   "response_ms_p95": 124,
+   "certificate": {
+    "valid": true,
+    "days_left": 12,
+    "error": null,
+    "check_enabled": true,
+    "warning_days": 30
+   },
+   "open_incidents": [],
+   "series": [
+    {
+     "start": "2026-12-28T14:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 117,
+     "max_ms": 128
+    },
+    {
+     "start": "2026-12-28T15:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 117,
+     "max_ms": 126
+    },
+    {
+     "start": "2026-12-28T15:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 116,
+     "max_ms": 124
+    },
+    {
+     "start": "2026-12-28T16:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 114,
+     "max_ms": 122
+    },
+    {
+     "start": "2026-12-28T16:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 118,
+     "max_ms": 136
+    },
+    {
+     "start": "2026-12-28T17:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 118,
+     "max_ms": 135
+    },
+    {
+     "start": "2026-12-28T17:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 109,
+     "max_ms": 123
+    },
+    {
+     "start": "2026-12-28T18:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 115,
+     "max_ms": 125
+    },
+    {
+     "start": "2026-12-28T18:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 112,
+     "max_ms": 127
+    },
+    {
+     "start": "2026-12-28T19:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 105,
+     "max_ms": 118
+    },
+    {
+     "start": "2026-12-28T19:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 98,
+     "max_ms": 110
+    },
+    {
+     "start": "2026-12-28T20:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 91,
+     "max_ms": 99
+    },
+    {
+     "start": "2026-12-28T20:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 99,
+     "max_ms": 105
+    },
+    {
+     "start": "2026-12-28T21:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 99,
+     "max_ms": 109
+    },
+    {
+     "start": "2026-12-28T21:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 96,
+     "max_ms": 113
+    },
+    {
+     "start": "2026-12-28T22:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 89,
+     "max_ms": 101
+    },
+    {
+     "start": "2026-12-28T22:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 81,
+     "max_ms": 89
+    },
+    {
+     "start": "2026-12-28T23:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 84,
+     "max_ms": 93
+    },
+    {
+     "start": "2026-12-28T23:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 78,
+     "max_ms": 91
+    },
+    {
+     "start": "2026-12-29T00:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 76,
+     "max_ms": 84
+    },
+    {
+     "start": "2026-12-29T00:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 70,
+     "max_ms": 80
+    },
+    {
+     "start": "2026-12-29T01:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 75,
+     "max_ms": 98
+    },
+    {
+     "start": "2026-12-29T01:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 68,
+     "max_ms": 83
+    },
+    {
+     "start": "2026-12-29T02:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 68,
+     "max_ms": 85
+    },
+    {
+     "start": "2026-12-29T02:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 70,
+     "max_ms": 77
+    },
+    {
+     "start": "2026-12-29T03:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 61,
+     "max_ms": 72
+    },
+    {
+     "start": "2026-12-29T03:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 72,
+     "max_ms": 77
+    },
+    {
+     "start": "2026-12-29T04:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 71,
+     "max_ms": 77
+    },
+    {
+     "start": "2026-12-29T04:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 74,
+     "max_ms": 79
+    },
+    {
+     "start": "2026-12-29T05:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 86,
+     "max_ms": 98
+    },
+    {
+     "start": "2026-12-29T05:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 79,
+     "max_ms": 88
+    },
+    {
+     "start": "2026-12-29T06:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 75,
+     "max_ms": 85
+    },
+    {
+     "start": "2026-12-29T06:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 81,
+     "max_ms": 100
+    },
+    {
+     "start": "2026-12-29T07:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 90,
+     "max_ms": 105
+    },
+    {
+     "start": "2026-12-29T07:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 87,
+     "max_ms": 101
+    },
+    {
+     "start": "2026-12-29T08:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 99,
+     "max_ms": 117
+    },
+    {
+     "start": "2026-12-29T08:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 92,
+     "max_ms": 105
+    },
+    {
+     "start": "2026-12-29T09:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 96,
+     "max_ms": 121
+    },
+    {
+     "start": "2026-12-29T09:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 107,
+     "max_ms": 119
+    },
+    {
+     "start": "2026-12-29T10:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 102,
+     "max_ms": 121
+    },
+    {
+     "start": "2026-12-29T10:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 107,
+     "max_ms": 132
+    },
+    {
+     "start": "2026-12-29T11:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 111,
+     "max_ms": 121
+    },
+    {
+     "start": "2026-12-29T11:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 106,
+     "max_ms": 114
+    },
+    {
+     "start": "2026-12-29T12:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 118,
+     "max_ms": 130
+    },
+    {
+     "start": "2026-12-29T12:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 115,
+     "max_ms": 129
+    },
+    {
+     "start": "2026-12-29T13:00:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 116,
+     "max_ms": 141
+    },
+    {
+     "start": "2026-12-29T13:30:00+00:00",
+     "checks": 6,
+     "failed": 0,
+     "avg_ms": 116,
+     "max_ms": 133
+    },
+    {
+     "start": "2026-12-29T14:00:00+00:00",
+     "checks": 3,
+     "failed": 0,
+     "avg_ms": 115,
+     "max_ms": 127
+    }
+   ],
+   "recent_checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "4ed76281-a968-45ff-8344-9f20c18460c8",
+   "name": "Old site",
+   "url": "https://old.example",
+   "status": "paused",
+   "status_since": null,
+   "last_checked": "2026-12-02T08:56:00+00:00",
+   "last_error": null,
+   "checks": 0,
+   "uptime_percent": null,
+   "response_ms_p50": null,
+   "response_ms_p95": null,
+   "certificate": {
+    "valid": null,
+    "days_left": null,
+    "error": null,
+    "check_enabled": true,
+    "warning_days": 30
+   },
+   "open_incidents": [],
+   "series": [
+    {
+     "start": "2026-12-28T14:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T15:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T15:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T16:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T16:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T17:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T17:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T18:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T18:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T19:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T19:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T20:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T20:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T21:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T21:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T22:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T22:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T23:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-28T23:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T00:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T00:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T01:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T01:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T02:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T02:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T03:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T03:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T04:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T04:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T05:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T05:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T06:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T06:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T07:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T07:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T08:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T08:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T09:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T09:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T10:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T10:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T11:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T11:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T12:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T12:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T13:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T13:30:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    },
+    {
+     "start": "2026-12-29T14:00:00+00:00",
+     "checks": 0,
+     "failed": 0,
+     "avg_ms": null,
+     "max_ms": null
+    }
+   ],
+   "recent_checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ ]
+}
