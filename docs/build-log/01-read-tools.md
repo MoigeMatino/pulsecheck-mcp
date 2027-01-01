@@ -25,13 +25,27 @@ tokens the server signs in with):
 - **`api.py`:** an async PulseCheck client that signs in with the token and turns every failure
   into a sentence: a refused token, a server waking up (502 or a timeout), a wrong URL.
 - **`words.py`:** the dashboard's JSON as short text: what needs you first, then a line per site.
-- **`list_sites`:** marked read-only. On the demo data it answers "Shop is down." and lists the
-  five sites, down first and paused last.
-- **Tests (10):** an MCP client connected in-process to the server; PulseCheck's API answered by
-  `httpx.MockTransport` from PulseCheck's own demo recording, at the recording's time, so every
-  "12 min ago" is exact.
+- **Five read tools**, all marked read-only:
+  - `list_sites`: on the demo data it answers "Shop is down." and lists the five sites, down
+    first and paused last;
+  - `site_status`: one site, with what its latest checks did ("the last 48 checks: 45 passed, 3
+    failed; the latest 3 in a row failed");
+  - `open_incidents`, `incident_timeline`: how long, how it ended, who was alerted, and
+    PulseCheck's explanation when it finished;
+  - `recent_checks`: follows PulseCheck's pages of checks (100 at a time, oldest first).
+- **Finding a site:** by id, exact name, exact address, then part of either. Two matches: it asks
+  which. None: it lists the real sites, so the model can correct itself.
+- **Tests (36):** an MCP client connected in-process to the server; PulseCheck's API answered by
+  a fake that filters and pages the way PulseCheck does, from PulseCheck's own demo recording, at
+  the recording's time, so every "12 min ago" is exact.
 
 ## What was learned
+
+- **Read the words the model will get, not only the tests.** Printing each tool's answer showed a
+  recovering incident described as "going on for 20 min" (it was back up: the 20 minutes were
+  the outage), and alert names like `back_up` leaking from the code. Both now have tests.
+- **Check values against the source.** A finished explanation has status `done`, not `ok`, as
+  first written; reading PulseCheck's code caught it before a test had to.
 
 - The current SDK is version 2, where `FastMCP` is `MCPServer`. Reading the installed source
   first avoided writing version 1 code that wouldn't import.

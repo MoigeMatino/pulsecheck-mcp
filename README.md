@@ -18,8 +18,8 @@ Shop is down.
 ```
 
 > **Status, 1 January 2027: being built** (milestone 1 of 3, [build log](docs/build-log/README.md)).
-> `list_sites` works, locally over stdio, with tests. More read tools, then write tools and a
-> hosted version, come next. It needs PulseCheck's personal access tokens
+> Five read tools work, locally over stdio, with 36 tests. Write tools and a hosted version come
+> next. It needs PulseCheck's personal access tokens
 > ([pulse-check #171](https://github.com/MoigeMatino/pulse-check/pull/171)).
 
 ## Contents
@@ -45,6 +45,15 @@ Shop is down.
 | Tool | What it answers |
 |---|---|
 | `list_sites` | Is anything wrong? Then every site: status and since when, uptime, typical response time, certificate days left, open incidents. `range`: `24h`, `7d` or `30d`. |
+| `site_status` | One site in detail: the last error, when it was last checked, typical and slowest response times, what its latest checks did, open incidents. |
+| `open_incidents` | What's still open or recovering, across all sites: how long, the last error, who was alerted, and PulseCheck's explanation when there is one. |
+| `incident_timeline` | A site's incidents, newest first: how long each lasted and how it ended. |
+| `recent_checks` | A site's checks in the last 1 to 24 hours, newest first: status code and time, or the error. `failed_only` for failures. |
+
+A site can be named by its name, its address or its id ("shop", "shop.example"); if a name matches
+more than one site, the tool asks which.
+
+All five only read, and are marked read-only.
 
 ## Use it with Claude
 

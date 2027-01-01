@@ -14,6 +14,13 @@ STATUS_WORDS = {
     "up": "up",
     "paused": "paused (checks stopped)",
 }
+ALERT_WORDS = {
+    "down": "down",
+    "back_up": "back up",
+    "ssl_invalid": "certificate invalid",
+    "ssl_fixed": "certificate fixed",
+    "ssl_expiring": "certificate expiring",
+}
 # The order a person wants to read them in: what needs them first.
 STATUS_ORDER = ["down", "recovering", "waiting", "up", "paused"]
 
@@ -104,4 +111,93 @@ def overview(dashboard: dict, now: datetime) -> str:
     )
     lines = [head, facts, ""] + [f"- {site_line(s, now)}" for s in sites]
     lines.append(f"\nAs of {clock(dashboard['generated_at'])}.")
+    return "\n".join(lines)
+
+
+def site_detail(site: dict, range: str, now: datetime) -> str:
+    """One site: its line from the overview, then what the last checks did and its incidents."""
+    lines = [site_line(site, now)]
+    if site["last_checked"]:
+        lines.append(
+            f"Last checked {ago(site['last_checked'], now)} ago ({clock(site['last_checked'])})."
+        )
+    if site["response_ms_p95"] is not None:
+        lines.append(
+            f"Over {range}: {site['checks']} checks; response "
+            f"{site['response_ms_p50']} ms typical, "
+            f"{site['response_ms_p95']} ms for the slowest 5%."
+        )
+    recent = site["recent_checks"]
+    if recent:
+        failed = recent.count(False)
+        streak = len(recent) - len("".join("x" if ok else "." for ok in recent).rstrip("."))
+        text = f"The last {len(recent)} checks: {len(recent) - failed} passed, {failed} failed"
+        text += f"; the latest {streak} in a row failed." if streak else "; the latest passed."
+        lines.append(text)
+    for incident in site["open_incidents"]:
+        lines.append(
+            f"Open incident #{incident['id']} ({incident['kind']}, {incident['state']}): "
+            f"started {clock(incident['started_at'])}, down {incident['times_down']} time(s)."
+        )
+    return "\n".join(lines)
+
+
+def incident_line(incident: dict, now: datetime) -> str:
+    kind = "certificate problem" if incident["kind"] == "ssl" else "outage"
+    head = f"#{incident['id']} {incident['website_name']}: {kind}, {incident['state']}"
+    parts = [head, f"started {clock(incident['started_at'])}"]
+    if incident["state"] == "resolved":
+        how = "checks stopped" if incident.get("ended_by") == "checks_stopped" else "recovered"
+        parts.append(f"lasted {span(incident['duration_seconds'])} ({how})")
+    elif incident["state"] == "recovering":
+        # Back up, and PulseCheck is waiting to be sure: the duration ran until the recovery.
+        back = (
+            f", back up since {clock(incident['recovered_at'])}"
+            if incident.get("recovered_at")
+            else ""
+        )
+        parts.append(f"was down for {span(incident['duration_seconds'])}{back}, settling")
+    else:
+        parts.append(f"going on for {span(incident['duration_seconds'])}")
+    if incident["times_down"] > 1:
+        parts.append(f"went down {incident['times_down']} times")
+    parts.append(f"{incident['failed_checks']} failed check(s)")
+    if incident.get("last_error"):
+        parts.append(f"last error: {incident['last_error']}")
+    sent = [a for a in incident.get("alerts", []) if a["status"] == "sent"]
+    failed = [a for a in incident.get("alerts", []) if a["status"] == "failed"]
+    if sent:
+        said = (f"{ALERT_WORDS.get(a['kind'], a['kind'])} by {a['channel']}" for a in sent)
+        parts.append("alerted: " + ", ".join(said))
+    if failed:
+        parts.append("alerts that failed to send: " + ", ".join(a["channel"] for a in failed))
+    line = "; ".join(parts) + "."
+    explanation = incident.get("explanation")
+    if explanation and explanation.get("status") == "done" and explanation.get("likely_cause"):
+        line += (
+            f"\n  PulseCheck's explanation ({explanation.get('confidence') or 'unrated'} "
+            f"confidence): {explanation['likely_cause']}"
+        )
+        if explanation.get("check_first"):
+            line += " Check first: " + "; ".join(explanation["check_first"]) + "."
+    return line
+
+
+def incidents(items: list[dict], now: datetime, empty: str) -> str:
+    if not items:
+        return empty
+    return "\n".join(f"- {incident_line(i, now)}" for i in items)
+
+
+def checks(items: list[dict], site: str, hours: int, failed_only: bool) -> str:
+    what = "failed checks" if failed_only else "checks"
+    if not items:
+        return f"No {what} for {site} in the last {hours} hour(s)."
+    lines = [f"{site}: {len(items)} {what} in the last {hours} hour(s), newest first."]
+    for check in reversed(items):
+        if check["is_up"]:
+            code = f"HTTP {check['status_code']}, " if check["status_code"] else ""
+            lines.append(f"- {clock(check['timestamp'])}: up, {code}{check['response_time']} ms")
+        else:
+            lines.append(f"- {clock(check['timestamp'])}: FAILED, {check['error_message']}")
     return "\n".join(lines)

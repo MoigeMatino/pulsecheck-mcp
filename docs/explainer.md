@@ -11,7 +11,10 @@ with every client that speaks MCP.
 
 It gives the assistant tools that read your PulseCheck account. Ask "is anything down?", and the
 assistant calls `list_sites`, which asks PulseCheck for the dashboard and answers in a few lines:
-what needs you first, then each site.
+what needs you first, then each site. Follow-up questions use the others: "what's wrong with the
+shop?" (`site_status`), "what's still broken?" (`open_incidents`), "has the API gone down
+before?" (`incident_timeline`), "show me the shop's last checks" (`recent_checks`). The assistant
+picks the tool from its description; you never name it.
 
 ## How it signs in
 

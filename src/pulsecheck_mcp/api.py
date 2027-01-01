@@ -65,6 +65,33 @@ class PulseCheck:
     async def dashboard(self, range: str = "24h", website_id: str | None = None) -> dict:
         return await self.get("/dashboard", range=range, website_id=website_id)
 
+    async def incidents(self, active_only: bool, limit: int) -> list[dict]:
+        answer = await self.get("/incidents", active_only=active_only, limit=limit)
+        return answer["data"]
+
+    async def site_incidents(self, website_id: str, limit: int) -> list[dict]:
+        answer = await self.get(f"/websites/{website_id}/incidents", limit=limit)
+        return answer["data"]
+
+    async def checks_since(
+        self, website_id: str, after: str, failed_only: bool, pages: int = 3
+    ) -> list[dict]:
+        """Checks after a time, oldest first, following PulseCheck's pages (100 each), at most
+        `pages` of them."""
+        found: list[dict] = []
+        for _ in range(pages):
+            page = await self.get(
+                f"/websites/{website_id}/uptime-logs",
+                after=after,
+                limit=100,
+                is_up=False if failed_only else None,
+            )
+            found += page["data"]
+            if not page["has_next"] or not page["next_cursor"]:
+                break
+            after = page["next_cursor"]
+        return found
+
 
 def _detail(response: httpx.Response) -> str | None:
     try:

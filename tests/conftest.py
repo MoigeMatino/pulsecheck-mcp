@@ -2,6 +2,7 @@
 (tests/fixtures, from PulseCheck's own demo recording), so no test reaches a real server."""
 
 import json
+import re
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -11,6 +12,7 @@ from mcp import Client
 
 from pulsecheck_mcp.api import PulseCheck
 from pulsecheck_mcp.server import build_server
+from pulsecheck_mcp.words import parse
 
 FIXTURES = Path(__file__).parent / "fixtures"
 TOKEN = "pc_test-token"
@@ -23,19 +25,48 @@ def fixture(name: str):
 
 
 class FakePulseCheck:
-    """Routes requests to recorded answers; a test can replace any route's answer."""
+    """PulseCheck's API, answered from recorded data the way PulseCheck would: filtering by site,
+    state and time, and paging checks 100 at a time. `routes` overrides any path's answer."""
 
     def __init__(self):
         self.requests: list[httpx.Request] = []
-        dashboard = fixture("dashboard-24h.json")
-        self.routes = {"/api/v1/dashboard": lambda request: httpx.Response(200, json=dashboard)}
+        self.routes: dict = {}
+        self.dashboard = fixture("dashboard-24h.json")
+        self.incident_list = fixture("incidents.json")["data"]
+        self.failed_checks = fixture("failed-checks.json")
 
     def handle(self, request: httpx.Request) -> httpx.Response:
         self.requests.append(request)
         if request.headers.get("Authorization") != f"Bearer {TOKEN}":
             return httpx.Response(401, json={"detail": "Invalid or expired token"})
-        route = self.routes.get(request.url.path)
-        return route(request) if route else httpx.Response(404, json={"detail": "Not Found"})
+        path, params = request.url.path, request.url.params
+        if path in self.routes:
+            return self.routes[path](request)
+        if path == "/api/v1/dashboard":
+            answer = dict(self.dashboard)
+            if "website_id" in params:
+                answer["sites"] = [s for s in answer["sites"] if s["id"] == params["website_id"]]
+            return httpx.Response(200, json=answer)
+        if path == "/api/v1/incidents":
+            items = self.incident_list
+            if params.get("active_only") == "true":
+                items = [i for i in items if i["state"] != "resolved"]
+            return httpx.Response(200, json={"data": items[: int(params.get("limit", 50))]})
+        if match := re.fullmatch(r"/api/v1/websites/([^/]+)/incidents", path):
+            items = [i for i in self.incident_list if i["website_id"] == match[1]]
+            return httpx.Response(200, json={"data": items[: int(params.get("limit", 50))]})
+        if match := re.fullmatch(r"/api/v1/websites/([^/]+)/uptime-logs", path):
+            after = parse(params["after"])
+            items = [
+                c for c in self.failed_checks.get(match[1], []) if parse(c["timestamp"]) > after
+            ]
+            if params.get("is_up") == "true":
+                items = [c for c in items if c["is_up"]]
+            page = items[:100]
+            more = len(items) > 100
+            cursor = page[-1]["timestamp"] if more else None
+            return httpx.Response(200, json={"data": page, "has_next": more, "next_cursor": cursor})
+        return httpx.Response(404, json={"detail": "Not Found"})
 
 
 @pytest.fixture
